@@ -1,0 +1,32 @@
+{
+  "item.examplemod.biba": "Biba",
+  "item.examplemod.pp": "PP",
+
+  "item.examplemod.schizo": "Schizoinator",
+
+  "item.examplemod.biba_sword": "Biba Sword",
+  "item.examplemod.biba_axe": "Biba Axe",
+  "item.examplemod.biba_pickaxe": "Biba Pickaxe",
+  "item.examplemod.biba_shovel": "Biba Shovel",
+  "item.examplemod.biba_hoe": "Biba Hoe",
+
+  "item.examplemod.pp_tool": "PP Tool",
+
+  "block.examplemod.biba_block": "Biba Block",
+  "block.examplemod.pp_block": "PP Block",
+  "block.examplemod.biba_ore": "Biba Ore",
+  "block.examplemod.pp_ore": "PP Ore",
+  "block.examplemod.converter": "Converter",
+  "block.examplemod.big_tnt": "Big TNT",
+
+
+  "creativetab.examplemod.myshit_items": "My Shit Items",
+  "creativetab.examplemod.myshit_blocks": "My Shit Blocks",
+
+
+  "tooltip.examplemod.biba": "Thats a fuel, food, and a reason to live",
+  "tooltip.examplemod.pp": "FARM FARM FARM FARM FARM",
+  "tooltip.examplemod.schizo": "RMB on enchanting table to get convertor, or on ground to fucking die lol",
+  "tooltip.examplemod.converter": "Drop tnt on it for shits and giggles",
+  "tooltip.examplemod.big_tnt": "Boom, but bigger"
+}

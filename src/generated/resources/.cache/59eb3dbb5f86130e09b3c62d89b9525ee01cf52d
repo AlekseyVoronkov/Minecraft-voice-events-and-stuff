@@ -1,0 +1,7 @@
+// 1.21	2025-08-20T17:21:33.4585	Loot Tables
+75ee93d02daba46a01b0afbfeb7622cd4372b639 data/examplemod/loot_table/blocks/biba_block.json
+60f172ecee07277e2347369a7308a46e043d34ab data/examplemod/loot_table/blocks/biba_ore.json
+d39a2f1567aff374e2b60b5915479468d8cfa1bb data/examplemod/loot_table/blocks/big_tnt.json
+a721d8f0abe3eb32a88c591156e2daf33a493879 data/examplemod/loot_table/blocks/converter.json
+5ba0ff4c83ec21fddb8ef66b7eaccf06d7c79008 data/examplemod/loot_table/blocks/pp_block.json
+64605f6ad23a8f59fa40056a4faf845bbecb2857 data/examplemod/loot_table/blocks/pp_ore.json

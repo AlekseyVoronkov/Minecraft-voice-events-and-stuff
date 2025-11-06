@@ -1,0 +1,19 @@
+// 1.21	2025-08-20T17:33:37.162305	Block States: examplemod
+a054dceb6bf44e8cb3df4c87d06d1ec9b977471d assets/examplemod/blockstates/biba_block.json
+cf651c88d2fe3178fda5c8623a1b5da1bec8b4f4 assets/examplemod/blockstates/biba_ore.json
+22eed280b78bc2c92e68c508b47bb172ed8190f6 assets/examplemod/blockstates/big_tnt.json
+565a1c6da314ecdb5bd545e9bbbbb65c062db061 assets/examplemod/blockstates/converter.json
+f410e111191bb6271bf2001e18a1127186f78e26 assets/examplemod/blockstates/pp_block.json
+3137841beafe6181648cafb7f1292326d44b3431 assets/examplemod/blockstates/pp_ore.json
+f5dd41b4c2de30f5db7f75d8fcc56297652162da assets/examplemod/models/block/biba_block.json
+a6a8188d48b16cb0e873ce3925de9aab247f562a assets/examplemod/models/block/biba_ore.json
+bab8c61f07fbf9685cb6920bf1b6bdaf37f0d8b6 assets/examplemod/models/block/big_tnt.json
+4c762bef9ac113c1466797b0e15991fefe9a9f6f assets/examplemod/models/block/converter.json
+63e10f202a4268935ddd2cc206c61b736e02a2eb assets/examplemod/models/block/pp_block.json
+a5e2751a1a4b2ac5ae03337e26c35b15f806651d assets/examplemod/models/block/pp_ore.json
+f57e9b1e29a9fb0d4f3d3d059e13f0946758d553 assets/examplemod/models/item/biba_block.json
+1fe90d05ae934bd9335447e9c464f226d0782c23 assets/examplemod/models/item/biba_ore.json
+51ccf64ec15fedb325dff72cc2dad9d0351bad81 assets/examplemod/models/item/big_tnt.json
+ddef45946a76e16a9a3d781511c629c6fcebb781 assets/examplemod/models/item/converter.json
+25024292e58b9f387955d26efb8e8570fa325781 assets/examplemod/models/item/pp_block.json
+c16b343f3e42b88e5690fa5021d8bc7753440d50 assets/examplemod/models/item/pp_ore.json
