@@ -10,7 +10,7 @@ public class ModToolTiers {
             ModTags.Blocks.NEEDS_BIBA_TOOL, () -> Ingredient.of(ModItems.BIBA.get()),
             ModTags.Blocks.INCORRECT_FOR_BIBA_TOOL);
 
-    public static final Tier PP = new ForgeTier(10000, 15, 9f, 80,
+    public static final Tier PP = new ForgeTier(10000, 13, 9f, 80,
             ModTags.Blocks.NEEDS_BIBA_TOOL, () -> Ingredient.of(ModItems.BIBA.get()),
             ModTags.Blocks.INCORRECT_FOR_BIBA_TOOL);
 }

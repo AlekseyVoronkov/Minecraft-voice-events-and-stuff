@@ -79,6 +79,18 @@ public class PacketHandler {
                 .consumerMainThread(SpawnBatsPacket::handle)
                 .add();
 
+        CHANNEL.messageBuilder(LightningStrikePacket.class, messageId++)
+                .encoder(LightningStrikePacket::encode)
+                .decoder(LightningStrikePacket::decode)
+                .consumerMainThread(LightningStrikePacket::handle)
+                .add();
+
+        CHANNEL.messageBuilder(DeleteRandomBlockTypePacket.class, messageId++)
+                .encoder(DeleteRandomBlockTypePacket::encode)
+                .decoder(DeleteRandomBlockTypePacket::decode)
+                .consumerMainThread(DeleteRandomBlockTypePacket::handle)
+                .add();
+
         CHANNEL.messageBuilder(AnnounceEventPacket.class, messageId++)
                 .encoder(AnnounceEventPacket::encode)
                 .decoder(AnnounceEventPacket::decode)
@@ -90,6 +102,7 @@ public class PacketHandler {
                 .decoder(AnnounceTriggerSwapPacket::decode)
                 .consumerMainThread(AnnounceTriggerSwapPacket::handle)
                 .add();
+
     }
 
 }

@@ -29,7 +29,7 @@ public class ModEvents {
             }
 
             for(BlockPos pos : PPToolItem.getBlocksToBeDestroyed(1, initialBlockPos, serverPlayer)) {
-                if(pos == initialBlockPos || !ppTool.isCorrectToolForDrops(mainHandItem, event.getLevel().getBlockState(pos))) {
+                if(pos == initialBlockPos) {
                     continue;
                 }
 

@@ -15,7 +15,7 @@ public class CustomVoiceEvent extends Event {
         if (Minecraft.getInstance().player == null || Minecraft.getInstance().level == null) {
             return;
         }
-        switch (random.nextInt(0,11)) {
+        switch (random.nextInt(0,13)) {
             case 0:
                 if (Minecraft.getInstance().player != null) {
                     SendPlayerFlying(Minecraft.getInstance().player);
@@ -78,6 +78,17 @@ public class CustomVoiceEvent extends Event {
             case 10:
                 PacketHandler.CHANNEL.send(
                         new SpawnBatsPacket(),
+                        PacketDistributor.SERVER.noArg()
+                );
+            case 11:
+                PacketHandler.CHANNEL.send(
+                        new LightningStrikePacket(),
+                        PacketDistributor.SERVER.noArg()
+                );
+                break;
+            case 12:
+                PacketHandler.CHANNEL.send(
+                        new DeleteRandomBlockTypePacket(),
                         PacketDistributor.SERVER.noArg()
                 );
                 break;

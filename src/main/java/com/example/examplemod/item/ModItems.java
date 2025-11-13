@@ -14,6 +14,8 @@ import net.minecraftforge.registries.RegistryObject;
 
 import java.util.List;
 
+import static net.minecraft.world.item.DiggerItem.createAttributes;
+
 public class ModItems {
     public static final DeferredRegister<Item> ITEMS =
             DeferredRegister.create(ForgeRegistries.ITEMS, ExampleMod.MOD_ID);
@@ -50,23 +52,23 @@ public class ModItems {
 
     public static final RegistryObject<Item> BIBA_PICKAXE = ITEMS.register("biba_pickaxe",
             () -> new PickaxeItem(ModToolTiers.BIBA, new Item.Properties()
-                    .attributes(PickaxeItem.createAttributes(ModToolTiers.BIBA, 1, -2.8f))));
+                    .attributes(createAttributes(ModToolTiers.BIBA, 1, -2.8f))));
 
     public static final RegistryObject<Item> BIBA_SHOVEL = ITEMS.register("biba_shovel",
             () -> new ShovelItem(ModToolTiers.BIBA, new Item.Properties()
-                    .attributes(ShovelItem.createAttributes(ModToolTiers.BIBA, 1.5f, -3.0f))));
+                    .attributes(createAttributes(ModToolTiers.BIBA, 1.5f, -3.0f))));
 
     public static final RegistryObject<Item> BIBA_AXE = ITEMS.register("biba_axe",
             () -> new AxeItem(ModToolTiers.BIBA, new Item.Properties()
-                    .attributes(AxeItem.createAttributes(ModToolTiers.BIBA, 6, -3.2f))));
+                    .attributes(createAttributes(ModToolTiers.BIBA, 6, -3.2f))));
 
     public static final RegistryObject<Item> BIBA_HOE = ITEMS.register("biba_hoe",
             () -> new HoeItem(ModToolTiers.BIBA, new Item.Properties()
-                    .attributes(HoeItem.createAttributes(ModToolTiers.BIBA, 0, -3.0f))));
+                    .attributes(createAttributes(ModToolTiers.BIBA, 0, -3.0f))));
 
     public static final RegistryObject<Item> PP_TOOL = ITEMS.register("pp_tool",
             () -> new PPToolItem(ModToolTiers.PP, new Item.Properties()
-                    .attributes(PickaxeItem.createAttributes(ModToolTiers.PP, 8, -4f))));
+                    .attributes(PickaxeItem.createAttributes(ModToolTiers.PP, 8, -3.0f))));
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);
     }
